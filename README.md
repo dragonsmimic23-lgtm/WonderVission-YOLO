@@ -14,7 +14,7 @@ Welcome to **WonderVision** — an unofficial Android YOLO vision app for real-t
 
 | Preview 1 | Preview 2 | Preview 3 |
 | :-------: | :-------: | :-------: |
-| ![Preview 1](/images/image_1.jpeg) | ![Preview 2](/images/image_2.jpeg) | ![Preview 3](/images/image_3.jpeg) |
+| ![Preview 1](/images/image_1.jpg) | ![Preview 2](/images/image_2.jpg) | ![Preview 3](/images/image_3.jpg) |
 
 ## Installation
 
