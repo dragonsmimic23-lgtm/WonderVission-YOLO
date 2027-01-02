@@ -80,7 +80,7 @@ Contributions, issues, and feature requests are welcome. Feel free to open an is
 
 ## License
 
-Specify your license here (e.g., MIT, Apache-2.0).
+See [`LICENSE.md`](LICENSE.md) for the full Terms and Conditions.
 
 ## Acknowledgements
 
